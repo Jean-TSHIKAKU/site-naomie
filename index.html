@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bibliographie - Présentation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    .images, .tableau{
+      margin-top: 2rem;
+    }
+
+    .images h2{
+      border-bottom: 5px solid #1abc9c;
+      padding-bottom: 0.5rem;
+    }
+
+    .tableau h2{
+      font-family:fantasy;
+      border-bottom: 5px solid #1abc9c;
+      padding-bottom: 0.5rem;
+      margin-left: 15%;
+      margin-right: 15%;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .gallery img {
+      max-width: 400px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Responsivité */
+    @media (max-width: 768px) {
+      .gallery {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    table{
+      border-collapse: collapse;
+      width: 60%;
+      margin: 20px auto;
+    }
+    td{
+      width: 150px;
+      height: 30px;
+      border: 1px solid white;
+      background-color: darkgray;
+      color: black;
+      text-align: center;
+    }
+    th{
+      background-color: #333;
+      width: 150px;
+      height: 30px;
+      border: 2px solid white;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>
+       Bibliographie de <strong style="color: greenyellow; font-size: 50px;">Noamie KASEYA KALAU</strong>
+    </h1>
+  </header>
+
+  <div class="container">
+
+    <section id="images" class="images">
+      <h2>Mes photos</h2>
+      <div class="gallery">
+        <img src="img1.jpeg" alt="Première image">
+        <img src="img2.jpeg" alt="Deuxième image">
+        <img src="img3.jpeg" alt="Troisième image">
+        <img src="img4.jpeg" alt="Quatrième image">
+        <img src="img5.jpeg" alt="Cinqième image">
+      </div>
+    </section>
+
+  </div>
+
+  <section id="tableau" class="tableau">
+      <h2>Mon tableau</h2>
+    <table>
+      <tr>
+        <th>Colonne 1</th>
+        <th>Colonne 2</th>
+        <th>Colonne 3</th>
+        <th>Colonne 4</th>
+      </tr>
+      
+      <tr>
+        <td>Ligne 2</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 3</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 4</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 5</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <td>Ligne 6</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 7</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 8</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 9</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <td>Ligne 10</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 11</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 12</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 13</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <td>Ligne 14</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 15</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Ligne 16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+  </section>
+
+</body>
+</html>
